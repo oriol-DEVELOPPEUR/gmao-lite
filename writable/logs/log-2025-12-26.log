@@ -1,0 +1,55 @@
+CRITICAL - 2025-12-26 22:48:47 --> Undefined array key "designation"
+in APPPATH\Views\equipements.php on line 6.
+ 1 APPPATH\Views\equipements.php(6): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "designation"', 'APPPATH\\Views\\equipements.php', 6)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\equipements.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('equipements', [], true)
+ 5 APPPATH\Controllers\EquipementController.php(14): view('equipements', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\EquipementController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipementController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-26 22:49:40 --> Undefined array key "designation"
+in APPPATH\Views\equipements.php on line 6.
+ 1 APPPATH\Views\equipements.php(6): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "designation"', 'APPPATH\\Views\\equipements.php', 6)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\equipements.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('equipements', [], true)
+ 5 APPPATH\Controllers\EquipementController.php(14): view('equipements', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\EquipementController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipementController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-26 22:49:55 --> Undefined array key "designation"
+in APPPATH\Views\equipements.php on line 6.
+ 1 APPPATH\Views\equipements.php(6): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "designation"', 'APPPATH\\Views\\equipements.php', 6)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\equipements.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('equipements', [], true)
+ 5 APPPATH\Controllers\EquipementController.php(14): view('equipements', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\EquipementController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipementController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-26 23:03:50 --> Undefined array key "code"
+in APPPATH\Views\equipements.php on line 46.
+ 1 APPPATH\Views\equipements.php(46): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "code"', 'APPPATH\\Views\\equipements.php', 46)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\equipements.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('equipements', [], true)
+ 5 APPPATH\Controllers\EquipementController.php(14): view('equipements', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\EquipementController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipementController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-26 23:04:11 --> Undefined array key "designation"
+in APPPATH\Views\equipements.php on line 47.
+ 1 APPPATH\Views\equipements.php(47): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "designation"', 'APPPATH\\Views\\equipements.php', 47)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\equipements.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('equipements', [], true)
+ 5 APPPATH\Controllers\EquipementController.php(14): view('equipements', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\EquipementController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipementController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

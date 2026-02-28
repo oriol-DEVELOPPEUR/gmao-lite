@@ -1,0 +1,440 @@
+CRITICAL - 2026-02-23 12:23:34 --> Undefined variable $coutGlobal
+in APPPATH\Views\reporting\index.php on line 13.
+ 1 APPPATH\Views\reporting\index.php(13): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $coutGlobal', 'APPPATH\\Views\\reporting\\index.php', 13)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(111): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 12:25:04 --> Undefined variable $coutMensuel
+in APPPATH\Views\reporting\index.php on line 13.
+ 1 APPPATH\Views\reporting\index.php(13): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $coutMensuel', 'APPPATH\\Views\\reporting\\index.php', 13)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(111): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 12:33:26 --> number_format(): Argument #1 ($num) must be of type float, array given
+in APPPATH\Views\reporting\index.php on line 13.
+ 1 APPPATH\Views\reporting\index.php(13): number_format([...], 0, ',', ' ')
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(112): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 12:38:53 --> Undefined variable $coutGlobal
+in APPPATH\Views\reporting\index.php on line 13.
+ 1 APPPATH\Views\reporting\index.php(13): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $coutGlobal', 'APPPATH\\Views\\reporting\\index.php', 13)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(112): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 12:57:10 --> Undefined variable $coutGlobal
+in APPPATH\Views\reporting\index.php on line 13.
+ 1 APPPATH\Views\reporting\index.php(13): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $coutGlobal', 'APPPATH\\Views\\reporting\\index.php', 13)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(112): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 12:58:42 --> number_format(): Argument #1 ($num) must be of type float, array given
+in APPPATH\Views\reporting\index.php on line 13.
+ 1 APPPATH\Views\reporting\index.php(13): number_format([...], 0, ',', ' ')
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(112): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 12:59:45 --> Undefined array key "mois"
+in APPPATH\Views\reporting\index.php on line 13.
+ 1 APPPATH\Views\reporting\index.php(13): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "mois"', 'APPPATH\\Views\\reporting\\index.php', 13)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(112): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:00:05 --> mktime(): Argument #4 ($month) must be of type ?int, array given
+in APPPATH\Views\reporting\index.php on line 13.
+ 1 APPPATH\Views\reporting\index.php(13): mktime(0, 0, 0, [...], 1)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(112): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:00:26 --> mktime(): Argument #1 ($hour) must be of type int, array given
+in APPPATH\Views\reporting\index.php on line 13.
+ 1 APPPATH\Views\reporting\index.php(13): mktime([...], 1)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(112): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:01:48 --> Undefined variable $row
+in APPPATH\Views\reporting\index.php on line 13.
+ 1 APPPATH\Views\reporting\index.php(13): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $row', 'APPPATH\\Views\\reporting\\index.php', 13)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(112): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:02:10 --> number_format(): Argument #1 ($num) must be of type float, array given
+in APPPATH\Views\reporting\index.php on line 13.
+ 1 APPPATH\Views\reporting\index.php(13): number_format([...], 0, ',', ' ')
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(112): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:03:27 --> Array to string conversion
+in APPPATH\Views\reporting\index.php on line 13.
+ 1 APPPATH\Views\reporting\index.php(13): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string conversion', 'APPPATH\\Views\\reporting\\index.php', 13)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(112): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:04:21 --> Array to string conversion
+in APPPATH\Views\reporting\index.php on line 13.
+ 1 APPPATH\Views\reporting\index.php(13): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string conversion', 'APPPATH\\Views\\reporting\\index.php', 13)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(104): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:04:23 --> Array to string conversion
+in APPPATH\Views\reporting\index.php on line 13.
+ 1 APPPATH\Views\reporting\index.php(13): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string conversion', 'APPPATH\\Views\\reporting\\index.php', 13)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(104): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:05:57 --> Undefined variable $db
+in APPPATH\Controllers\ReportingController.php on line 75.
+ 1 APPPATH\Controllers\ReportingController.php(75): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $db', 'APPPATH\\Controllers\\ReportingController.php', 75)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:09:07 --> Undefined variable $db
+in APPPATH\Controllers\ReportingController.php on line 49.
+ 1 APPPATH\Controllers\ReportingController.php(49): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $db', 'APPPATH\\Controllers\\ReportingController.php', 49)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:09:55 --> Undefined variable $coutMensuel
+in APPPATH\Controllers\ReportingController.php on line 106.
+ 1 APPPATH\Controllers\ReportingController.php(106): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $coutMensuel', 'APPPATH\\Controllers\\ReportingController.php', 106)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:10:47 --> Undefined variable $labelsEquip
+in APPPATH\Controllers\ReportingController.php on line 109.
+ 1 APPPATH\Controllers\ReportingController.php(109): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $labelsEquip', 'APPPATH\\Controllers\\ReportingController.php', 109)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:12:34 --> Undefined variable $coutGlobal
+in APPPATH\Views\reporting\index.php on line 13.
+ 1 APPPATH\Views\reporting\index.php(13): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $coutGlobal', 'APPPATH\\Views\\reporting\\index.php', 13)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(107): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:13:00 --> number_format(): Argument #1 ($num) must be of type float, array given
+in APPPATH\Views\reporting\index.php on line 13.
+ 1 APPPATH\Views\reporting\index.php(13): number_format([...], 0, ',', ' ')
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(107): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:13:23 --> Array to string conversion
+in APPPATH\Views\reporting\index.php on line 13.
+ 1 APPPATH\Views\reporting\index.php(13): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string conversion', 'APPPATH\\Views\\reporting\\index.php', 13)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(107): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:16:08 --> syntax error, unexpected token "=>"
+in APPPATH\Controllers\ReportingController.php on line 101.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\ReportingController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ReportingController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ReportingController')
+ 4 SYSTEMPATH\CodeIgniter.php(892): class_exists('\\App\\Controllers\\ReportingController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:16:53 --> Undefined variable $chartLabels
+in APPPATH\Views\reporting\index.php on line 229.
+ 1 APPPATH\Views\reporting\index.php(229): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $chartLabels', 'APPPATH\\Views\\reporting\\index.php', 229)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(104): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:19:34 --> Undefined variable $chartLabels
+in APPPATH\Views\reporting\index.php on line 229.
+ 1 APPPATH\Views\reporting\index.php(229): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $chartLabels', 'APPPATH\\Views\\reporting\\index.php', 229)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(104): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:20:12 --> Undefined variable $chartLabels
+in APPPATH\Views\reporting\index.php on line 229.
+ 1 APPPATH\Views\reporting\index.php(229): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $chartLabels', 'APPPATH\\Views\\reporting\\index.php', 229)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(104): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:20:15 --> Undefined variable $chartLabels
+in APPPATH\Views\reporting\index.php on line 229.
+ 1 APPPATH\Views\reporting\index.php(229): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $chartLabels', 'APPPATH\\Views\\reporting\\index.php', 229)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(104): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:20:15 --> Undefined variable $chartLabels
+in APPPATH\Views\reporting\index.php on line 229.
+ 1 APPPATH\Views\reporting\index.php(229): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $chartLabels', 'APPPATH\\Views\\reporting\\index.php', 229)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(104): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:20:16 --> Undefined variable $chartLabels
+in APPPATH\Views\reporting\index.php on line 229.
+ 1 APPPATH\Views\reporting\index.php(229): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $chartLabels', 'APPPATH\\Views\\reporting\\index.php', 229)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(104): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:34:58 --> syntax error, unexpected token "public"
+in APPPATH\Controllers\ReportingController.php on line 30.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\ReportingController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ReportingController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ReportingController')
+ 4 SYSTEMPATH\CodeIgniter.php(892): class_exists('\\App\\Controllers\\ReportingController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:35:34 --> Unmatched '}'
+in APPPATH\Controllers\ReportingController.php on line 139.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\ReportingController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ReportingController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ReportingController')
+ 4 SYSTEMPATH\CodeIgniter.php(892): class_exists('\\App\\Controllers\\ReportingController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:35:51 --> Undefined property: App\Controllers\ReportingController::$demandeModel
+in APPPATH\Controllers\ReportingController.php on line 35.
+ 1 APPPATH\Controllers\ReportingController.php(35): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\ReportingController::$demandeModel', 'APPPATH\\Controllers\\ReportingController.php', 35)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:40:02 --> Undefined property: App\Controllers\ReportingController::$interventionModel
+in APPPATH\Controllers\ReportingController.php on line 39.
+ 1 APPPATH\Controllers\ReportingController.php(39): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\ReportingController::$interventionModel', 'APPPATH\\Controllers\\ReportingController.php', 39)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:40:39 --> Undefined variable $demandesOuvertes
+in APPPATH\Views\reporting\index.php on line 12.
+ 1 APPPATH\Views\reporting\index.php(12): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $demandesOuvertes', 'APPPATH\\Views\\reporting\\index.php', 12)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(133): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:43:39 --> Undefined property: App\Controllers\ReportingController::$demandeModel
+in APPPATH\Controllers\ReportingController.php on line 34.
+ 1 APPPATH\Controllers\ReportingController.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\ReportingController::$demandeModel', 'APPPATH\\Controllers\\ReportingController.php', 34)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:46:47 --> Class "App\Models\DemandeModel" not found
+in APPPATH\Controllers\ReportingController.php on line 15.
+ 1 SYSTEMPATH\CodeIgniter.php(906): App\Controllers\ReportingController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-02-23 13:50:57 --> mysqli_sql_exception: Champ 'statut' inconnu dans where clause in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\wamp64\www\projet_test_competences\system\Database\BaseBuilder.php(1700): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\wamp64\www\projet_test_competences\system\Model.php(606): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+#5 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(33): CodeIgniter\Model->countAllResults()
+#6 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#7 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#8 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2026-02-23 13:50:57 --> Champ 'statut' inconnu dans where clause
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1700): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `interventions`
+WHERE `statut` = :statut:', [...], false)
+ 2 SYSTEMPATH\Model.php(606): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+ 3 APPPATH\Controllers\ReportingController.php(33): CodeIgniter\Model->countAllResults()
+ 4 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 6 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-02-23 13:51:18 --> mysqli_sql_exception: Champ 'statut_demande' inconnu dans where clause in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\wamp64\www\projet_test_competences\system\Database\BaseBuilder.php(1700): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\wamp64\www\projet_test_competences\system\Model.php(606): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+#5 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(33): CodeIgniter\Model->countAllResults()
+#6 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#7 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#8 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2026-02-23 13:51:18 --> Champ 'statut_demande' inconnu dans where clause
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1700): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `interventions`
+WHERE `statut_demande` = :statut_demande:', [...], false)
+ 2 SYSTEMPATH\Model.php(606): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+ 3 APPPATH\Controllers\ReportingController.php(33): CodeIgniter\Model->countAllResults()
+ 4 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 6 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-23 13:53:19 --> Undefined variable $interventionsEnCours
+in APPPATH\Views\reporting\index.php on line 17.
+ 1 APPPATH\Views\reporting\index.php(17): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $interventionsEnCours', 'APPPATH\\Views\\reporting\\index.php', 17)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(117): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-02-23 15:44:20 --> Error connecting to the database: mysqli_sql_exception: Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:174
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(174): mysqli->real_connect('localhost', 'root', '', 'test_comp_db', 3306, '', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(573): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\wamp64\www\projet_test_competences\app\Controllers\BaseController.php(68): CodeIgniter\Database\BaseConnection->query('\r\n        SELEC...')
+#4 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(907): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+#5 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(490): CodeIgniter\CodeIgniter->createController()
+#6 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(573): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\wamp64\www\projet_test_competences\app\Controllers\BaseController.php(68): CodeIgniter\Database\BaseConnection->query('\r\n        SELEC...')
+#3 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(907): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+#4 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(490): CodeIgniter\CodeIgniter->createController()
+#5 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#7 {main}
+CRITICAL - 2026-02-23 15:44:20 --> Unable to connect to the database.
+Main connection [MySQLi]: Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(573): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Controllers\BaseController.php(68): CodeIgniter\Database\BaseConnection->query('
+        SELECT COUNT(*) AS total
+        FROM pieces
+        WHERE stock_actuel <= seuil_alerte
+    ')
+ 3 SYSTEMPATH\CodeIgniter.php(907): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+ 4 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\CodeIgniter->createController()
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

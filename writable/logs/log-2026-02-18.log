@@ -1,0 +1,81 @@
+ERROR - 2026-02-18 00:23:43 --> mysqli_sql_exception: Champ 'p.id_piece' inconnu dans on clause in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(295): mysqli->query('\r\n            S...', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\r\n            S...')
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\r\n            S...')
+#3 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(178): CodeIgniter\Database\BaseConnection->query('\r\n            S...')
+#4 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+#5 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#6 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#7 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2026-02-18 00:23:43 --> Champ 'p.id_piece' inconnu dans on clause
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 APPPATH\Controllers\ReportingController.php(178): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                DATE_FORMAT(date_demande, \'%Y-%m\') as mois,
+                COALESCE(SUM(cp.quantite * p.prix_unit),0) as total
+            FROM demandes_maintenance m
+            LEFT JOIN consommation_pieces cp on cp.id_piece = p.id_piece
+            LEFT JOIN pieces p ON p.id_piece = cp.id_piece
+            WHERE m.statut_demande = \'CLOTURER\'
+            GROUP BY mois
+            ORDER BY mois ASC
+        ')
+ 2 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-18 00:53:42 --> Undefined variable $chartLabels
+in APPPATH\Views\reporting\index.php on line 229.
+ 1 APPPATH\Views\reporting\index.php(229): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $chartLabels', 'APPPATH\\Views\\reporting\\index.php', 229)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(216): view('reporting/index', [...])
+ 6 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-18 01:03:21 --> Cannot redeclare activeMenu() (previously declared in C:\wamp64\www\projet_test_competences\app\Views\layout.php:52)
+in APPPATH\Views\layout.php on line 52.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-02-18 01:07:17 --> Cannot redeclare activeMenu() (previously declared in C:\wamp64\www\projet_test_competences\app\Views\layout.php:52)
+in APPPATH\Views\layout.php on line 52.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-02-18 01:07:22 --> Cannot redeclare activeMenu() (previously declared in C:\wamp64\www\projet_test_competences\app\Views\layout.php:52)
+in APPPATH\Views\layout.php on line 52.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-02-18 01:17:34 --> Cannot redeclare activeMenu() (previously declared in C:\wamp64\www\projet_test_competences\app\Views\layout.php:52)
+in APPPATH\Views\layout.php on line 52.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-02-18 01:17:36 --> Cannot redeclare activeMenu() (previously declared in C:\wamp64\www\projet_test_competences\app\Views\layout.php:52)
+in APPPATH\Views\layout.php on line 52.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-02-18 01:17:57 --> Call to undefined function activeMenu()
+in APPPATH\Views\layout.php on line 60.
+ 1 SYSTEMPATH\View\View.php(213): include()
+ 2 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->render('layout', [], true)
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(216): view('reporting/index', [...])
+ 6 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-18 01:18:31 --> Cannot redeclare activeMenu() (previously declared in C:\wamp64\www\projet_test_competences\app\Views\layout.php:56)
+in APPPATH\Views\layout.php on line 56.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-02-18 01:20:45 --> Cannot redeclare activeMenu() (previously declared in C:\wamp64\www\projet_test_competences\app\Helpers\menu_helper.php:4)
+in APPPATH\Views\layout.php on line 56.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-02-18 01:20:47 --> Cannot redeclare activeMenu() (previously declared in C:\wamp64\www\projet_test_competences\app\Helpers\menu_helper.php:4)
+in APPPATH\Views\layout.php on line 56.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-02-18 01:20:48 --> Cannot redeclare activeMenu() (previously declared in C:\wamp64\www\projet_test_competences\app\Helpers\menu_helper.php:4)
+in APPPATH\Views\layout.php on line 56.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()

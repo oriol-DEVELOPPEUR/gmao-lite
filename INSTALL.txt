@@ -1,0 +1,66 @@
+
+INSTALL.txt – Projet projet-competences
+
+
+1. Prérequis
+Serveur local : XAMPP / WAMP / MAMP
+PHP 8.x
+MySQL / MariaDB
+Apache
+phpMyAdmin
+Navigateur web
+
+2. Installation du projet
+Décompresser le fichier projet-competences.zip.
+Placer le dossier projet-competences dans le répertoire du serveur web.
+Vérifier que le dossier s’appelle bien : projet-competences
+
+
+3. Configuration du VirtualHost
+Le projet fonctionne avec un VirtualHost Apache.
+URL du projet : http://projet-competences.local/
+Exemple de page : http://projet-competences.local/home
+
+Important
+Si le VirtualHost n’est pas configuré, adapter le baseURL dans : le fichier .env ou app/Config/App.php
+
+4. Configuration du baseURL
+Dans le fichier .env : app.baseURL = 'http://projet-competences.local/'
+
+
+5. Création de la base de données
+Ouvrir phpMyAdmin.
+Créer une nouvelle base de données :
+Nom : test_comp_db (ou selon votre choix)
+Encodage : utf8_general_ci
+Importer la base :
+Cliquer sur Importer
+Sélectionner le fichier : db/test_comp_db.sql
+Cliquer sur Exécuter
+
+6. Configuration de la base de données
+Dans le fichier .env, renseigner :
+database.default.hostname = localhost
+database.default.database = test_comp_db
+
+database.default.username = root
+database.default.password =
+database.default.DBDriver = MySQLi
+(Adapter selon votre environnement)
+
+7. Lancer le projet
+Démarrer Apache et MySQL.
+Ouvrir un navigateur.
+Accéder au projet :http://projet-competences.local/
+
+8. Vérifications
+Affichage de la liste des demandes
+Clôture d’une demande
+Création d’une intervention
+Navigation sans erreur 404
+
+9. Remarques
+Les fichiers de logs se trouvent dans writable/logs/
+Le projet est livré prêt à l’emploi
+La base de données est incluse sous forme de script SQL
+

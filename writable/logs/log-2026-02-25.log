@@ -1,0 +1,44 @@
+CRITICAL - 2026-02-25 08:14:57 --> Undefined variable $interventionsEnCours
+in APPPATH\Views\reporting\index.php on line 24.
+ 1 APPPATH\Views\reporting\index.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $interventionsEnCours', 'APPPATH\\Views\\reporting\\index.php', 24)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(128): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-25 15:09:29 --> Undefined variable $coutMaintenanceParMois
+in APPPATH\Views\reporting\index.php on line 66.
+ 1 APPPATH\Views\reporting\index.php(66): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $coutMaintenanceParMois', 'APPPATH\\Views\\reporting\\index.php', 66)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(128): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-25 15:10:32 --> Undefined variable $coutMaintenanceParMois
+in APPPATH\Views\reporting\index.php on line 69.
+ 1 APPPATH\Views\reporting\index.php(69): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $coutMaintenanceParMois', 'APPPATH\\Views\\reporting\\index.php', 69)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(128): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-25 15:10:47 --> Undefined variable $topPieces
+in APPPATH\Views\reporting\index.php on line 72.
+ 1 APPPATH\Views\reporting\index.php(72): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $topPieces', 'APPPATH\\Views\\reporting\\index.php', 72)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(128): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

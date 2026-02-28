@@ -1,0 +1,570 @@
+ERROR - 2026-02-22 05:43:34 --> mysqli_sql_exception: Champ 'statut' inconnu dans where clause in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\wamp64\www\projet_test_competences\system\Database\BaseBuilder.php(1700): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\wamp64\www\projet_test_competences\system\Model.php(606): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+#5 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(33): CodeIgniter\Model->countAllResults()
+#6 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(52): App\Controllers\ReportingController->kpi()
+#7 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#8 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#9 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2026-02-22 05:43:35 --> Champ 'statut' inconnu dans where clause
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1700): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `interventions`
+WHERE `statut` = :statut:', [...], false)
+ 2 SYSTEMPATH\Model.php(606): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+ 3 APPPATH\Controllers\ReportingController.php(33): CodeIgniter\Model->countAllResults()
+ 4 APPPATH\Controllers\ReportingController.php(52): App\Controllers\ReportingController->kpi()
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-02-22 05:44:07 --> mysqli_sql_exception: Champ 'statut_demande' inconnu dans where clause in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\wamp64\www\projet_test_competences\system\Database\BaseBuilder.php(1700): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\wamp64\www\projet_test_competences\system\Model.php(606): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+#5 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(33): CodeIgniter\Model->countAllResults()
+#6 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(52): App\Controllers\ReportingController->kpi()
+#7 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#8 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#9 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2026-02-22 05:44:07 --> Champ 'statut_demande' inconnu dans where clause
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1700): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `interventions`
+WHERE `statut_demande` = :statut_demande:', [...], false)
+ 2 SYSTEMPATH\Model.php(606): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+ 3 APPPATH\Controllers\ReportingController.php(33): CodeIgniter\Model->countAllResults()
+ 4 APPPATH\Controllers\ReportingController.php(52): App\Controllers\ReportingController->kpi()
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-02-22 05:46:49 --> mysqli_sql_exception: Champ 'statut' inconnu dans where clause in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\wamp64\www\projet_test_competences\system\Database\BaseBuilder.php(1700): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\wamp64\www\projet_test_competences\system\Model.php(606): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+#5 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(33): CodeIgniter\Model->countAllResults()
+#6 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(52): App\Controllers\ReportingController->kpi()
+#7 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#8 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#9 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2026-02-22 05:46:49 --> Champ 'statut' inconnu dans where clause
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1700): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `interventions`
+WHERE `statut` = :statut:', [...], false)
+ 2 SYSTEMPATH\Model.php(606): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+ 3 APPPATH\Controllers\ReportingController.php(33): CodeIgniter\Model->countAllResults()
+ 4 APPPATH\Controllers\ReportingController.php(52): App\Controllers\ReportingController->kpi()
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-02-22 05:52:49 --> mysqli_sql_exception: Champ 'statut_demande' inconnu dans where clause in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\wamp64\www\projet_test_competences\system\Database\BaseBuilder.php(1700): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 C:\wamp64\www\projet_test_competences\system\Model.php(606): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+#5 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(33): CodeIgniter\Model->countAllResults()
+#6 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(52): App\Controllers\ReportingController->kpi()
+#7 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#8 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#9 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2026-02-22 05:52:49 --> Champ 'statut_demande' inconnu dans where clause
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1700): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `interventions`
+WHERE `statut_demande` = :statut_demande:', [...], false)
+ 2 SYSTEMPATH\Model.php(606): CodeIgniter\Database\BaseBuilder->countAllResults(true)
+ 3 APPPATH\Controllers\ReportingController.php(33): CodeIgniter\Model->countAllResults()
+ 4 APPPATH\Controllers\ReportingController.php(52): App\Controllers\ReportingController->kpi()
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-22 05:59:11 --> Undefined variable $data
+in APPPATH\Controllers\ReportingController.php on line 25.
+ 1 APPPATH\Controllers\ReportingController.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data', 'APPPATH\\Controllers\\ReportingController.php', 25)
+ 2 APPPATH\Controllers\ReportingController.php(52): App\Controllers\ReportingController->kpi()
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-22 06:14:42 --> Class "App\Models\DemandeModel" not found
+in APPPATH\Controllers\ReportingController.php on line 14.
+ 1 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 2 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 3 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-22 06:16:51 --> Class "App\Models\DemandeModel" not found
+in APPPATH\Controllers\ReportingController.php on line 16.
+ 1 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 2 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 3 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-22 06:18:00 --> Class "App\Controllers\DemandeMaintenanceModel" not found
+in APPPATH\Controllers\ReportingController.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(906): App\Controllers\ReportingController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(490): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-22 06:18:50 --> Class "App\Models\DemandeModel" not found
+in APPPATH\Controllers\ReportingController.php on line 16.
+ 1 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 2 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 3 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-22 06:22:06 --> syntax error, unexpected token "new"
+in APPPATH\Controllers\ReportingController.php on line 16.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\ReportingController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ReportingController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ReportingController')
+ 4 SYSTEMPATH\CodeIgniter.php(892): class_exists('\\App\\Controllers\\ReportingController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-02-22 06:22:23 --> mysqli_sql_exception: Champ 'equipements.nom' inconnu dans field list in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `equipem...', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `equipem...')
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `equipem...')
+#3 C:\wamp64\www\projet_test_competences\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `equipem...', Array, false)
+#4 C:\wamp64\www\projet_test_competences\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\wamp64\www\projet_test_competences\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(50): CodeIgniter\BaseModel->findAll()
+#7 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#8 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#9 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2026-02-22 06:22:23 --> Champ 'equipements.nom' inconnu dans field list
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `equipements`.`nom`, COUNT(*) as total
+FROM `interventions`
+JOIN `equipements` ON `equipements`.`id` = `interventions`.`equipement_id`
+GROUP BY `equipement_id`
+ORDER BY `total` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\ReportingController.php(50): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-02-22 06:46:11 --> mysqli_sql_exception: Champ 'equipements.id_interv' inconnu dans on clause in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `equipem...', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `equipem...')
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `equipem...')
+#3 C:\wamp64\www\projet_test_competences\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `equipem...', Array, false)
+#4 C:\wamp64\www\projet_test_competences\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\wamp64\www\projet_test_competences\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(54): CodeIgniter\BaseModel->findAll()
+#7 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#8 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#9 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2026-02-22 06:46:11 --> Champ 'equipements.id_interv' inconnu dans on clause
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `equipements`.`designation_equip`, COUNT(*) as total
+FROM `interventions`
+JOIN `equipements` ON `equipements`.`id_interv` = `interventions`.`id_equip`
+GROUP BY `id_equip`
+ORDER BY `total` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\ReportingController.php(54): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-02-22 06:46:46 --> mysqli_sql_exception: Champ: 'id_equip' dans group statement est ambigu in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `equipem...', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `equipem...')
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `equipem...')
+#3 C:\wamp64\www\projet_test_competences\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `equipem...', Array, false)
+#4 C:\wamp64\www\projet_test_competences\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\wamp64\www\projet_test_competences\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(54): CodeIgniter\BaseModel->findAll()
+#7 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#8 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#9 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2026-02-22 06:46:46 --> Champ: 'id_equip' dans group statement est ambigu
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `equipements`.`designation_equip`, COUNT(*) as total
+FROM `interventions`
+JOIN `equipements` ON `equipements`.`id_equip` = `interventions`.`id_equip`
+GROUP BY `id_equip`
+ORDER BY `total` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\ReportingController.php(54): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-02-22 06:46:49 --> mysqli_sql_exception: Champ: 'id_equip' dans group statement est ambigu in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `equipem...', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `equipem...')
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `equipem...')
+#3 C:\wamp64\www\projet_test_competences\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `equipem...', Array, false)
+#4 C:\wamp64\www\projet_test_competences\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\wamp64\www\projet_test_competences\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(54): CodeIgniter\BaseModel->findAll()
+#7 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#8 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#9 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2026-02-22 06:46:49 --> Champ: 'id_equip' dans group statement est ambigu
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `equipements`.`designation_equip`, COUNT(*) as total
+FROM `interventions`
+JOIN `equipements` ON `equipements`.`id_equip` = `interventions`.`id_equip`
+GROUP BY `id_equip`
+ORDER BY `total` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\ReportingController.php(54): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-02-22 06:47:21 --> mysqli_sql_exception: Champ 'equipements.id' inconnu dans on clause in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `equipem...', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `equipem...')
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `equipem...')
+#3 C:\wamp64\www\projet_test_competences\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `equipem...', Array, false)
+#4 C:\wamp64\www\projet_test_competences\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\wamp64\www\projet_test_competences\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(54): CodeIgniter\BaseModel->findAll()
+#7 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#8 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#9 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2026-02-22 06:47:21 --> Champ 'equipements.id' inconnu dans on clause
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `equipements`.`designation_equip`, COUNT(*) as total
+FROM `interventions`
+JOIN `equipements` ON `equipements`.`id` = `interventions`.`id_equip`
+GROUP BY `id_equip`
+ORDER BY `total` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\ReportingController.php(54): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-22 06:50:14 --> Undefined variable $db
+in APPPATH\Controllers\ReportingController.php on line 49.
+ 1 APPPATH\Controllers\ReportingController.php(49): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $db', 'APPPATH\\Controllers\\ReportingController.php', 49)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-22 06:50:59 --> syntax error, unexpected variable "$db", expecting ";" or "{"
+in APPPATH\Controllers\ReportingController.php on line 16.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\ReportingController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ReportingController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ReportingController')
+ 4 SYSTEMPATH\CodeIgniter.php(892): class_exists('\\App\\Controllers\\ReportingController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-22 06:51:28 --> Undefined variable $topEquipements
+in APPPATH\Controllers\ReportingController.php on line 66.
+ 1 APPPATH\Controllers\ReportingController.php(66): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $topEquipements', 'APPPATH\\Controllers\\ReportingController.php', 66)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-22 06:52:16 --> Undefined array key "designation_equip"
+in APPPATH\Controllers\ReportingController.php on line 67.
+ 1 APPPATH\Controllers\ReportingController.php(67): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "designation_equip"', 'APPPATH\\Controllers\\ReportingController.php', 67)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-02-22 06:55:57 --> mysqli_sql_exception: Champ 'equipements.id' inconnu dans on clause in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `equipem...', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `equipem...')
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `equipem...')
+#3 C:\wamp64\www\projet_test_competences\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `equipem...', Array, false)
+#4 C:\wamp64\www\projet_test_competences\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\wamp64\www\projet_test_competences\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(54): CodeIgniter\BaseModel->findAll()
+#7 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#8 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#9 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2026-02-22 06:55:57 --> Champ 'equipements.id' inconnu dans on clause
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `equipements`.`designation_equip`, COUNT(*) as total
+FROM `interventions`
+JOIN `equipements` ON `equipements`.`id` = `interventions`.`id_equip`
+GROUP BY `id_equip`
+ORDER BY `total` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\ReportingController.php(54): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-02-22 06:59:43 --> mysqli_sql_exception: Champ: 'id_equip' dans group statement est ambigu in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `equipem...', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `equipem...')
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `equipem...')
+#3 C:\wamp64\www\projet_test_competences\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `equipem...', Array, false)
+#4 C:\wamp64\www\projet_test_competences\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\wamp64\www\projet_test_competences\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(54): CodeIgniter\BaseModel->findAll()
+#7 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#8 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#9 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2026-02-22 06:59:43 --> Champ: 'id_equip' dans group statement est ambigu
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `equipements`.`designation_equip`, COUNT(*) as total
+FROM `interventions`
+JOIN `equipements` ON `equipements`.`id_equip` = `interventions`.`id_equip`
+GROUP BY `id_equip`
+ORDER BY `total` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\ReportingController.php(54): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-02-22 07:00:38 --> mysqli_sql_exception: Champ: 'id_equip' dans group statement est ambigu in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `equipem...', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `equipem...')
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `equipem...')
+#3 C:\wamp64\www\projet_test_competences\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `equipem...', Array, false)
+#4 C:\wamp64\www\projet_test_competences\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\wamp64\www\projet_test_competences\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(58): CodeIgniter\BaseModel->findAll()
+#7 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#8 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#9 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2026-02-22 07:00:38 --> Champ: 'id_equip' dans group statement est ambigu
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `equipements`.`designation_equip`, COUNT(*) as total
+FROM `interventions`
+JOIN `equipements` ON `equipements`.`id_equip` = `interventions`.`id_equip`
+GROUP BY `id_equip`
+ORDER BY `total` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\ReportingController.php(58): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-02-22 07:00:39 --> mysqli_sql_exception: Champ: 'id_equip' dans group statement est ambigu in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `equipem...', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `equipem...')
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `equipem...')
+#3 C:\wamp64\www\projet_test_competences\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `equipem...', Array, false)
+#4 C:\wamp64\www\projet_test_competences\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\wamp64\www\projet_test_competences\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(58): CodeIgniter\BaseModel->findAll()
+#7 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#8 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#9 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2026-02-22 07:00:39 --> Champ: 'id_equip' dans group statement est ambigu
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `equipements`.`designation_equip`, COUNT(*) as total
+FROM `interventions`
+JOIN `equipements` ON `equipements`.`id_equip` = `interventions`.`id_equip`
+GROUP BY `id_equip`
+ORDER BY `total` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\ReportingController.php(58): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-22 07:04:37 --> Undefined variable $interventionsEnCours
+in APPPATH\Views\reporting\index.php on line 24.
+ 1 APPPATH\Views\reporting\index.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $interventionsEnCours', 'APPPATH\\Views\\reporting\\index.php', 24)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(110): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-22 07:10:06 --> Undefined variable $interventionsEnCours
+in APPPATH\Views\reporting\index.php on line 17.
+ 1 APPPATH\Views\reporting\index.php(17): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $interventionsEnCours', 'APPPATH\\Views\\reporting\\index.php', 17)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(110): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-22 07:12:14 --> Undefined variable $demandesEn_cours
+in APPPATH\Views\reporting\index.php on line 17.
+ 1 APPPATH\Views\reporting\index.php(17): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $demandesEn_cours', 'APPPATH\\Views\\reporting\\index.php', 17)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(110): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-22 07:14:19 --> Undefined variable $demandesEncours
+in APPPATH\Views\reporting\index.php on line 17.
+ 1 APPPATH\Views\reporting\index.php(17): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $demandesEncours', 'APPPATH\\Views\\reporting\\index.php', 17)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(110): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-22 07:14:59 --> Undefined variable $demandesEncours
+in APPPATH\Views\reporting\index.php on line 17.
+ 1 APPPATH\Views\reporting\index.php(17): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $demandesEncours', 'APPPATH\\Views\\reporting\\index.php', 17)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(110): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-22 07:21:12 --> Undefined variable $interventionsCloturees
+in APPPATH\Views\reporting\index.php on line 19.
+ 1 APPPATH\Views\reporting\index.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $interventionsCloturees', 'APPPATH\\Views\\reporting\\index.php', 19)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(110): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-22 07:22:24 --> Undefined variable $demandesEncours
+in APPPATH\Views\reporting\index.php on line 17.
+ 1 APPPATH\Views\reporting\index.php(17): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $demandesEncours', 'APPPATH\\Views\\reporting\\index.php', 17)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(110): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-22 07:24:50 --> Undefined variable $coutGlobal
+in APPPATH\Views\reporting\index.php on line 27.
+ 1 APPPATH\Views\reporting\index.php(27): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $coutGlobal', 'APPPATH\\Views\\reporting\\index.php', 27)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(111): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-22 07:31:50 --> Undefined variable $chartLabels
+in APPPATH\Views\reporting\index.php on line 93.
+ 1 APPPATH\Views\reporting\index.php(93): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $chartLabels', 'APPPATH\\Views\\reporting\\index.php', 93)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(111): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-22 07:32:34 --> Undefined variable $chartLabels
+in APPPATH\Views\reporting\index.php on line 93.
+ 1 APPPATH\Views\reporting\index.php(93): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $chartLabels', 'APPPATH\\Views\\reporting\\index.php', 93)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(111): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-22 10:03:33 --> Undefined variable $chartLabels
+in APPPATH\Views\reporting\index.php on line 93.
+ 1 APPPATH\Views\reporting\index.php(93): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $chartLabels', 'APPPATH\\Views\\reporting\\index.php', 93)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(111): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-22 10:03:33 --> Undefined variable $chartLabels
+in APPPATH\Views\reporting\index.php on line 93.
+ 1 APPPATH\Views\reporting\index.php(93): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $chartLabels', 'APPPATH\\Views\\reporting\\index.php', 93)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(111): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-22 10:13:13 --> Undefined variable $chartValues
+in APPPATH\Views\reporting\index.php on line 96.
+ 1 APPPATH\Views\reporting\index.php(96): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $chartValues', 'APPPATH\\Views\\reporting\\index.php', 96)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(111): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

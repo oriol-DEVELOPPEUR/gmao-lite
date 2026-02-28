@@ -1,0 +1,437 @@
+ERROR - 2026-02-17 10:29:47 --> mysqli_sql_exception: Erreur de syntaxe près de ''CLOTURER' à la ligne 1 in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(161): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...')
+#4 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+#5 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#6 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#7 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2026-02-17 10:29:47 --> Erreur de syntaxe près de ''CLOTURER' à la ligne 1
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 APPPATH\Controllers\ReportingController.php(161): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) as total FROM demandes_maintenance WHERE statut = \'CLOTURER')
+ 2 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-02-17 10:30:22 --> mysqli_sql_exception: Erreur de syntaxe près de '=== 'CLOTURER' à la ligne 1 in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(161): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...')
+#4 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+#5 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#6 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#7 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2026-02-17 10:30:22 --> Erreur de syntaxe près de '=== 'CLOTURER' à la ligne 1
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 APPPATH\Controllers\ReportingController.php(161): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) as total FROM demandes_maintenance WHERE statut === \'CLOTURER')
+ 2 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-02-17 10:31:38 --> mysqli_sql_exception: Erreur de syntaxe près de ''CLOTURER' à la ligne 1 in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(161): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...')
+#4 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+#5 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#6 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#7 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2026-02-17 10:31:38 --> Erreur de syntaxe près de ''CLOTURER' à la ligne 1
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 APPPATH\Controllers\ReportingController.php(161): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) as total FROM demandes_maintenance WHERE statut = \'CLOTURER')
+ 2 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-02-17 10:31:58 --> mysqli_sql_exception: Champ 'statut' inconnu dans where clause in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(161): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...')
+#4 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+#5 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#6 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#7 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2026-02-17 10:31:58 --> Champ 'statut' inconnu dans where clause
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 APPPATH\Controllers\ReportingController.php(161): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) as total FROM demandes_maintenance WHERE statut = \'CLOTURER\'')
+ 2 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-17 10:34:29 --> Undefined variable $total
+in APPPATH\Controllers\ReportingController.php on line 187.
+ 1 APPPATH\Controllers\ReportingController.php(187): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $total', 'APPPATH\\Controllers\\ReportingController.php', 187)
+ 2 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-17 10:34:45 --> Undefined array key "totalInterventions"
+in APPPATH\Views\reporting\index.php on line 9.
+ 1 APPPATH\Views\reporting\index.php(9): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "totalInterventions"', 'APPPATH\\Views\\reporting\\index.php', 9)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(153): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-02-17 11:42:38 --> mysqli_sql_exception: Champ 'date_intervention' inconnu dans field list in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(295): mysqli->query('\r\n            S...', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\r\n            S...')
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\r\n            S...')
+#3 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(165): CodeIgniter\Database\BaseConnection->query('\r\n            S...')
+#4 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+#5 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#6 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#7 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2026-02-17 11:42:38 --> Champ 'date_intervention' inconnu dans field list
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 APPPATH\Controllers\ReportingController.php(165): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                DATE_FORMAT(date_intervention, \'%Y-%m\') as mois,
+                COUNT(*) as total
+            FROM demandes_maintenance
+            WHERE statut_demande = \'CLOTURER\'
+            GROUP BY mois
+            ORDER BY mois ASC
+        ')
+ 2 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-02-17 11:43:53 --> mysqli_sql_exception: Champ 'cout_total' inconnu dans field list in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(295): mysqli->query('\r\n            S...', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\r\n            S...')
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\r\n            S...')
+#3 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(178): CodeIgniter\Database\BaseConnection->query('\r\n            S...')
+#4 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+#5 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#6 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#7 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2026-02-17 11:43:53 --> Champ 'cout_total' inconnu dans field list
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 APPPATH\Controllers\ReportingController.php(178): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                DATE_FORMAT(date_demande, \'%Y-%m\') as mois,
+                SUM(cout_total) as total
+            FROM demandes_maintenance
+            WHERE statut_demande = \'CLOTURER\'
+            GROUP BY mois
+            ORDER BY mois ASC
+        ')
+ 2 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-02-17 12:13:12 --> mysqli_sql_exception: Champ 'date_intervention' inconnu dans field list in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(295): mysqli->query('\r\n            S...', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\r\n            S...')
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\r\n            S...')
+#3 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(178): CodeIgniter\Database\BaseConnection->query('\r\n            S...')
+#4 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+#5 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#6 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#7 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2026-02-17 12:13:12 --> Champ 'date_intervention' inconnu dans field list
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 APPPATH\Controllers\ReportingController.php(178): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                DATE_FORMAT(date_intervention, \'%Y-%m\') as mois,
+                COALESCE(SUM(cp.quantite * p.prix_unit),0) as total
+            FROM demandes_maintenance m
+            LEFT JOIN consommation_pieces cp on cp.id_demande = m.id_demande
+            LEFT JOIN pieces p ON p.id_piece = cp.id_piece
+            WHERE m.statut_demande = \'CLOTURER\'
+            GROUP BY mois
+            ORDER BY mois ASC
+        ')
+ 2 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-02-17 12:13:49 --> mysqli_sql_exception: Champ 'cp.id_demande' inconnu dans on clause in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(295): mysqli->query('\r\n            S...', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('\r\n            S...')
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('\r\n            S...')
+#3 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(178): CodeIgniter\Database\BaseConnection->query('\r\n            S...')
+#4 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+#5 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#6 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#7 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2026-02-17 12:13:49 --> Champ 'cp.id_demande' inconnu dans on clause
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 APPPATH\Controllers\ReportingController.php(178): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                DATE_FORMAT(date_demande, \'%Y-%m\') as mois,
+                COALESCE(SUM(cp.quantite * p.prix_unit),0) as total
+            FROM demandes_maintenance m
+            LEFT JOIN consommation_pieces cp on cp.id_demande = m.id_demande
+            LEFT JOIN pieces p ON p.id_piece = cp.id_piece
+            WHERE m.statut_demande = \'CLOTURER\'
+            GROUP BY mois
+            ORDER BY mois ASC
+        ')
+ 2 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-17 12:28:45 --> Undefined variable $demandesOuvertes
+in APPPATH\Views\reporting\index.php on line 136.
+ 1 APPPATH\Views\reporting\index.php(136): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $demandesOuvertes', 'APPPATH\\Views\\reporting\\index.php', 136)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(218): view('reporting/index', [...])
+ 6 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-17 12:30:29 --> syntax error, unexpected token ";"
+in APPPATH\Views\reporting\index.php on line 136.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 3 APPPATH\Controllers\ReportingController.php(218): view('reporting/index', [...])
+ 4 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-17 12:31:01 --> Undefined variable $demandesOuvertes
+in APPPATH\Views\reporting\index.php on line 136.
+ 1 APPPATH\Views\reporting\index.php(136): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $demandesOuvertes', 'APPPATH\\Views\\reporting\\index.php', 136)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(218): view('reporting/index', [...])
+ 6 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-17 12:31:58 --> syntax error, unexpected token ";"
+in APPPATH\Views\reporting\index.php on line 136.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 3 APPPATH\Controllers\ReportingController.php(218): view('reporting/index', [...])
+ 4 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-17 12:32:15 --> Undefined variable $demandesEncours
+in APPPATH\Views\reporting\index.php on line 143.
+ 1 APPPATH\Views\reporting\index.php(143): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $demandesEncours', 'APPPATH\\Views\\reporting\\index.php', 143)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(218): view('reporting/index', [...])
+ 6 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-17 12:33:28 --> syntax error, unexpected token ";"
+in APPPATH\Views\reporting\index.php on line 136.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 3 APPPATH\Controllers\ReportingController.php(218): view('reporting/index', [...])
+ 4 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-17 12:33:59 --> Undefined variable $demandesEncours
+in APPPATH\Views\reporting\index.php on line 143.
+ 1 APPPATH\Views\reporting\index.php(143): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $demandesEncours', 'APPPATH\\Views\\reporting\\index.php', 143)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(218): view('reporting/index', [...])
+ 6 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-17 12:34:24 --> Undefined variable $demandesEncours
+in APPPATH\Views\reporting\index.php on line 143.
+ 1 APPPATH\Views\reporting\index.php(143): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $demandesEncours', 'APPPATH\\Views\\reporting\\index.php', 143)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(218): view('reporting/index', [...])
+ 6 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-17 12:34:26 --> Undefined variable $demandesEncours
+in APPPATH\Views\reporting\index.php on line 143.
+ 1 APPPATH\Views\reporting\index.php(143): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $demandesEncours', 'APPPATH\\Views\\reporting\\index.php', 143)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(218): view('reporting/index', [...])
+ 6 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-17 12:34:42 --> View themes, no current section.
+in SYSTEMPATH\View\View.php on line 394.
+ 1 APPPATH\Views\reporting\index.php(217): CodeIgniter\View\View->endSection()
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(218): view('reporting/index', [...])
+ 6 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-17 12:35:40 --> View themes, no current section.
+in SYSTEMPATH\View\View.php on line 394.
+ 1 APPPATH\Views\reporting\index.php(217): CodeIgniter\View\View->endSection()
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(218): view('reporting/index', [...])
+ 6 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-17 12:35:41 --> View themes, no current section.
+in SYSTEMPATH\View\View.php on line 394.
+ 1 APPPATH\Views\reporting\index.php(217): CodeIgniter\View\View->endSection()
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(218): view('reporting/index', [...])
+ 6 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-17 12:36:17 --> Undefined variable $chartLabels
+in APPPATH\Views\reporting\index.php on line 229.
+ 1 APPPATH\Views\reporting\index.php(229): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $chartLabels', 'APPPATH\\Views\\reporting\\index.php', 229)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(218): view('reporting/index', [...])
+ 6 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-17 12:36:18 --> Undefined variable $chartLabels
+in APPPATH\Views\reporting\index.php on line 229.
+ 1 APPPATH\Views\reporting\index.php(229): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $chartLabels', 'APPPATH\\Views\\reporting\\index.php', 229)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(218): view('reporting/index', [...])
+ 6 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-17 12:37:11 --> Undefined variable $chartLabels
+in APPPATH\Views\reporting\index.php on line 229.
+ 1 APPPATH\Views\reporting\index.php(229): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $chartLabels', 'APPPATH\\Views\\reporting\\index.php', 229)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(218): view('reporting/index', [...])
+ 6 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-17 12:37:18 --> Undefined variable $chartLabels
+in APPPATH\Views\reporting\index.php on line 229.
+ 1 APPPATH\Views\reporting\index.php(229): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $chartLabels', 'APPPATH\\Views\\reporting\\index.php', 229)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(218): view('reporting/index', [...])
+ 6 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-17 12:37:20 --> Undefined variable $chartLabels
+in APPPATH\Views\reporting\index.php on line 229.
+ 1 APPPATH\Views\reporting\index.php(229): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $chartLabels', 'APPPATH\\Views\\reporting\\index.php', 229)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(218): view('reporting/index', [...])
+ 6 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-17 12:37:23 --> Undefined variable $chartLabels
+in APPPATH\Views\reporting\index.php on line 229.
+ 1 APPPATH\Views\reporting\index.php(229): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $chartLabels', 'APPPATH\\Views\\reporting\\index.php', 229)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(218): view('reporting/index', [...])
+ 6 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-02-17 12:37:40 --> Undefined variable $chartLabels
+in APPPATH\Views\reporting\index.php on line 229.
+ 1 APPPATH\Views\reporting\index.php(229): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $chartLabels', 'APPPATH\\Views\\reporting\\index.php', 229)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(218): view('reporting/index', [...])
+ 6 APPPATH\Controllers\ReportingController.php(58): App\Controllers\ReportingController->kpi()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

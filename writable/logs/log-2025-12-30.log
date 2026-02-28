@@ -1,0 +1,958 @@
+CRITICAL - 2025-12-30 00:05:24 --> Undefined variable $totalDemandes
+in APPPATH\Views\reporting\index.php on line 4.
+ 1 APPPATH\Views\reporting\index.php(4): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $totalDemandes', 'APPPATH\\Views\\reporting\\index.php', 4)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(58): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 00:06:52 --> Too few arguments to function esc(), 0 passed in C:\wamp64\www\projet_test_competances\app\Views\reporting\index.php on line 4 and at least 1 expected
+in SYSTEMPATH\Common.php on line 424.
+ 1 APPPATH\Views\reporting\index.php(4): esc()
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reporting\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('reporting/index', [], true)
+ 5 APPPATH\Controllers\ReportingController.php(58): view('reporting/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 00:32:12 --> Call to undefined method App\Models\DemandeMaintenanceModel::consommationParPiece
+in SYSTEMPATH\Model.php on line 842.
+ 1 APPPATH\Controllers\ReportingController.php(41): CodeIgniter\Model->__call('consommationParPiece', [])
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2025-12-30 00:48:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-12-30 00:51:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-12-30 00:51:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-30 00:52:12 --> Allowed fields must be specified for model: "App\Models\DemandeMaintenanceModel"
+in SYSTEMPATH\BaseModel.php on line 1242.
+ 1 SYSTEMPATH\BaseModel.php(1242): CodeIgniter\Database\Exceptions\DataException::forInvalidAllowedFields('App\\Models\\DemandeMaintenanceModel')
+ 2 SYSTEMPATH\BaseModel.php(757): CodeIgniter\BaseModel->doProtectFields([...])
+ 3 SYSTEMPATH\Model.php(730): CodeIgniter\BaseModel->insert([...], true)
+ 4 APPPATH\Controllers\DemandeMaintenanceController.php(44): CodeIgniter\Model->insert([...])
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->store()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 00:54:30 --> Allowed fields must be specified for model: "App\Models\DemandeMaintenanceModel"
+in SYSTEMPATH\BaseModel.php on line 1242.
+ 1 SYSTEMPATH\BaseModel.php(1242): CodeIgniter\Database\Exceptions\DataException::forInvalidAllowedFields('App\\Models\\DemandeMaintenanceModel')
+ 2 SYSTEMPATH\BaseModel.php(757): CodeIgniter\BaseModel->doProtectFields([...])
+ 3 SYSTEMPATH\Model.php(730): CodeIgniter\BaseModel->insert([...], true)
+ 4 APPPATH\Controllers\DemandeMaintenanceController.php(45): CodeIgniter\Model->insert([...])
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->store()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 00:57:43 --> Allowed fields must be specified for model: "App\Models\DemandeMaintenanceModel"
+in SYSTEMPATH\BaseModel.php on line 1242.
+ 1 SYSTEMPATH\BaseModel.php(1242): CodeIgniter\Database\Exceptions\DataException::forInvalidAllowedFields('App\\Models\\DemandeMaintenanceModel')
+ 2 SYSTEMPATH\BaseModel.php(757): CodeIgniter\BaseModel->doProtectFields([...])
+ 3 SYSTEMPATH\Model.php(730): CodeIgniter\BaseModel->insert([...], true)
+ 4 APPPATH\Controllers\DemandeMaintenanceController.php(45): CodeIgniter\Model->insert([...])
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->store()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-12-30 01:02:47 --> mysqli_sql_exception: Le champ 'designation_equip' ne peut être vide (null) in C:\wamp64\www\projet_test_competances\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competances\system\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `de...', 0)
+#1 C:\wamp64\www\projet_test_competances\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `de...')
+#2 C:\wamp64\www\projet_test_competances\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `de...')
+#3 C:\wamp64\www\projet_test_competances\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `de...', Array, false)
+#4 C:\wamp64\www\projet_test_competances\system\Model.php(330): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\wamp64\www\projet_test_competances\system\BaseModel.php(782): CodeIgniter\Model->doInsert(Array)
+#6 C:\wamp64\www\projet_test_competances\system\Model.php(730): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\wamp64\www\projet_test_competances\app\Controllers\DemandeMaintenanceController.php(45): CodeIgniter\Model->insert(Array)
+#8 C:\wamp64\www\projet_test_competances\system\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->store()
+#9 C:\wamp64\www\projet_test_competances\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+#10 C:\wamp64\www\projet_test_competances\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\wamp64\www\projet_test_competances\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2025-12-30 01:02:47 --> Le champ 'designation_equip' ne peut être vide (null)
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `demandes_maintenance` (`id_equip`, `designation_equip`, `date_demande`, `description`, `statut_demande`) VALUES (:id_equip:, :designation_equip:, :date_demande:, :description:, :statut_demande:)', [...], false)
+ 2 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(782): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(730): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\DemandeMaintenanceController.php(45): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->store()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2025-12-30 01:07:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-12-30 01:08:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-30 01:24:37 --> Too few arguments to function App\Controllers\InterventionController::create(), 0 passed in C:\wamp64\www\projet_test_competances\system\CodeIgniter.php on line 934 and exactly 1 expected
+in APPPATH\Controllers\InterventionController.php on line 34.
+ 1 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->create()
+ 2 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 3 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 01:24:41 --> Too few arguments to function App\Controllers\InterventionController::create(), 0 passed in C:\wamp64\www\projet_test_competances\system\CodeIgniter.php on line 934 and exactly 1 expected
+in APPPATH\Controllers\InterventionController.php on line 34.
+ 1 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->create()
+ 2 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 3 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 01:24:58 --> syntax error, unexpected token "public"
+in APPPATH\Controllers\InterventionController.php on line 91.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\InterventionController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\InterventionController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\InterventionController')
+ 4 SYSTEMPATH\CodeIgniter.php(892): class_exists('\\App\\Controllers\\InterventionController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 01:28:42 --> syntax error, unexpected token "public"
+in APPPATH\Controllers\InterventionController.php on line 91.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\InterventionController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\InterventionController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\InterventionController')
+ 4 SYSTEMPATH\CodeIgniter.php(892): class_exists('\\App\\Controllers\\InterventionController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 01:28:43 --> syntax error, unexpected token "public"
+in APPPATH\Controllers\InterventionController.php on line 91.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\InterventionController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\InterventionController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\InterventionController')
+ 4 SYSTEMPATH\CodeIgniter.php(892): class_exists('\\App\\Controllers\\InterventionController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 01:29:30 --> syntax error, unexpected token "public"
+in APPPATH\Controllers\InterventionController.php on line 91.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\InterventionController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\InterventionController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\InterventionController')
+ 4 SYSTEMPATH\CodeIgniter.php(892): class_exists('\\App\\Controllers\\InterventionController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 01:29:31 --> syntax error, unexpected token "public"
+in APPPATH\Controllers\InterventionController.php on line 91.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\InterventionController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\InterventionController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\InterventionController')
+ 4 SYSTEMPATH\CodeIgniter.php(892): class_exists('\\App\\Controllers\\InterventionController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 01:30:28 --> syntax error, unexpected variable "$db", expecting "function" or "const"
+in APPPATH\Controllers\InterventionController.php on line 98.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\InterventionController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\InterventionController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\InterventionController')
+ 4 SYSTEMPATH\CodeIgniter.php(892): class_exists('\\App\\Controllers\\InterventionController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 01:31:00 --> syntax error, unexpected token "return", expecting "function" or "const"
+in APPPATH\Controllers\InterventionController.php on line 102.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(289): CodeIgniter\Autoloader\Autoloader->includeFile('APPPATH\\Controllers\\InterventionController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(267): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\InterventionController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\InterventionController')
+ 4 SYSTEMPATH\CodeIgniter.php(892): class_exists('\\App\\Controllers\\InterventionController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(486): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 01:32:30 --> Too few arguments to function App\Controllers\InterventionController::create(), 0 passed in C:\wamp64\www\projet_test_competances\system\CodeIgniter.php on line 934 and exactly 1 expected
+in APPPATH\Controllers\InterventionController.php on line 34.
+ 1 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->create()
+ 2 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 3 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 01:33:01 --> Too few arguments to function App\Controllers\InterventionController::create(), 0 passed in C:\wamp64\www\projet_test_competances\system\CodeIgniter.php on line 934 and exactly 1 expected
+in APPPATH\Controllers\InterventionController.php on line 34.
+ 1 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->create()
+ 2 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 3 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2025-12-30 01:44:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-30 01:44:06 --> Undefined variable $id_demande
+in APPPATH\Views\interventions\create.php on line 31.
+ 1 APPPATH\Views\interventions\create.php(31): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $id_demande', 'APPPATH\\Views\\interventions\\create.php', 31)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\interventions\\create.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('interventions/create', [], true)
+ 5 APPPATH\Controllers\InterventionController.php(38): view('interventions/create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->create()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2025-12-30 01:46:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-30 01:46:38 --> Undefined variable $id_interv
+in APPPATH\Views\interventions\create.php on line 31.
+ 1 APPPATH\Views\interventions\create.php(31): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $id_interv', 'APPPATH\\Views\\interventions\\create.php', 31)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\interventions\\create.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('interventions/create', [], true)
+ 5 APPPATH\Controllers\InterventionController.php(38): view('interventions/create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->create()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2025-12-30 01:54:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-30 01:54:34 --> Undefined variable $id_interv
+in APPPATH\Views\interventions\create.php on line 31.
+ 1 APPPATH\Views\interventions\create.php(31): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $id_interv', 'APPPATH\\Views\\interventions\\create.php', 31)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\interventions\\create.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('interventions/create', [], true)
+ 5 APPPATH\Controllers\InterventionController.php(38): view('interventions/create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->create()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2025-12-30 01:57:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-30 01:57:23 --> Undefined variable $pieces
+in APPPATH\Views\interventions\create.php on line 51.
+ 1 APPPATH\Views\interventions\create.php(51): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $pieces', 'APPPATH\\Views\\interventions\\create.php', 51)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\interventions\\create.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('interventions/create', [], true)
+ 5 APPPATH\Controllers\InterventionController.php(38): view('interventions/create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->create()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2025-12-30 02:02:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-30 02:02:16 --> Undefined variable $demandes
+in APPPATH\Views\interventions\create.php on line 32.
+ 1 APPPATH\Views\interventions\create.php(32): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $demandes', 'APPPATH\\Views\\interventions\\create.php', 32)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\interventions\\create.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('interventions/create', [], true)
+ 5 APPPATH\Controllers\InterventionController.php(38): view('interventions/create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->create()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 02:05:27 --> Call to a member function findAll() on null
+in APPPATH\Controllers\InterventionController.php on line 37.
+ 1 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->create()
+ 2 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 3 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 02:07:08 --> Call to a member function findAll() on null
+in APPPATH\Controllers\InterventionController.php on line 37.
+ 1 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->create()
+ 2 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 3 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2025-12-30 02:11:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-12-30 02:13:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-12-30 02:17:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-12-30 02:18:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-30 02:19:10 --> Undefined array key "stock_actuel"
+in APPPATH\Controllers\InterventionController.php on line 56.
+ 1 APPPATH\Controllers\InterventionController.php(56): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "stock_actuel"', 'APPPATH\\Controllers\\InterventionController.php', 56)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->store()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2025-12-30 02:20:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-12-30 02:27:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-12-30 02:30:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-30 02:30:55 --> Undefined array key "stock_actuel"
+in APPPATH\Controllers\InterventionController.php on line 56.
+ 1 APPPATH\Controllers\InterventionController.php(56): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "stock_actuel"', 'APPPATH\\Controllers\\InterventionController.php', 56)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->store()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 02:31:27 --> Undefined array key "quantite"
+in APPPATH\Controllers\InterventionController.php on line 56.
+ 1 APPPATH\Controllers\InterventionController.php(56): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "quantite"', 'APPPATH\\Controllers\\InterventionController.php', 56)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->store()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2025-12-30 02:34:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-30 02:36:43 --> Undefined array key "stock_actuel"
+in APPPATH\Controllers\InterventionController.php on line 56.
+ 1 APPPATH\Controllers\InterventionController.php(56): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "stock_actuel"', 'APPPATH\\Controllers\\InterventionController.php', 56)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->store()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2025-12-30 02:39:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-12-30 02:39:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-30 02:39:39 --> Undefined array key "stock_actuel"
+in APPPATH\Controllers\InterventionController.php on line 56.
+ 1 APPPATH\Controllers\InterventionController.php(56): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "stock_actuel"', 'APPPATH\\Controllers\\InterventionController.php', 56)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->store()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 02:40:21 --> Undefined array key "stock_actuel"
+in APPPATH\Controllers\InterventionController.php on line 56.
+ 1 APPPATH\Controllers\InterventionController.php(56): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "stock_actuel"', 'APPPATH\\Controllers\\InterventionController.php', 56)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->store()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2025-12-30 02:40:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-30 02:40:38 --> Undefined array key "stock_actuel"
+in APPPATH\Controllers\InterventionController.php on line 56.
+ 1 APPPATH\Controllers\InterventionController.php(56): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "stock_actuel"', 'APPPATH\\Controllers\\InterventionController.php', 56)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->store()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2025-12-30 02:46:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-30 02:46:55 --> Undefined array key "stock_actuel"
+in APPPATH\Controllers\InterventionController.php on line 56.
+ 1 APPPATH\Controllers\InterventionController.php(56): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "stock_actuel"', 'APPPATH\\Controllers\\InterventionController.php', 56)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->store()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 02:51:18 --> Undefined array key "stock_actuel"
+in APPPATH\Controllers\InterventionController.php on line 56.
+ 1 APPPATH\Controllers\InterventionController.php(56): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "stock_actuel"', 'APPPATH\\Controllers\\InterventionController.php', 56)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->store()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 02:53:20 --> Undefined array key "stock_actuel"
+in APPPATH\Controllers\InterventionController.php on line 56.
+ 1 APPPATH\Controllers\InterventionController.php(56): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "stock_actuel"', 'APPPATH\\Controllers\\InterventionController.php', 56)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->store()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 02:57:03 --> Undefined variable $stockActuel
+in APPPATH\Controllers\InterventionController.php on line 58.
+ 1 APPPATH\Controllers\InterventionController.php(58): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $stockActuel', 'APPPATH\\Controllers\\InterventionController.php', 58)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->store()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 02:57:38 --> Undefined array key "prix_unit"
+in APPPATH\Controllers\InterventionController.php on line 74.
+ 1 APPPATH\Controllers\InterventionController.php(74): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "prix_unit"', 'APPPATH\\Controllers\\InterventionController.php', 74)
+ 2 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->store()
+ 3 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 4 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-12-30 03:06:26 --> mysqli_sql_exception: La table 'test_comp_db.demandes' n'existe pas in C:\wamp64\www\projet_test_competances\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competances\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `interve...', 0)
+#1 C:\wamp64\www\projet_test_competances\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `interve...')
+#2 C:\wamp64\www\projet_test_competances\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `interve...')
+#3 C:\wamp64\www\projet_test_competances\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `interve...', Array, false)
+#4 C:\wamp64\www\projet_test_competances\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\wamp64\www\projet_test_competances\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\wamp64\www\projet_test_competances\app\Controllers\InterventionController.php(27): CodeIgniter\BaseModel->findAll()
+#7 C:\wamp64\www\projet_test_competances\system\CodeIgniter.php(934): App\Controllers\InterventionController->index()
+#8 C:\wamp64\www\projet_test_competances\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+#9 C:\wamp64\www\projet_test_competances\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\wamp64\www\projet_test_competances\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2025-12-30 03:06:26 --> La table 'test_comp_db.demandes' n'existe pas
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `interventions`.*, `demandes`.`description`
+FROM `interventions`
+JOIN `demandes` ON `demandes`.`id_demande` = `interventions`.`id_demande`', [], false)
+ 2 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\InterventionController.php(27): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-12-30 03:08:34 --> mysqli_sql_exception: Champ 'demandes.description' inconnu dans field list in C:\wamp64\www\projet_test_competances\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competances\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `interve...', 0)
+#1 C:\wamp64\www\projet_test_competances\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `interve...')
+#2 C:\wamp64\www\projet_test_competances\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `interve...')
+#3 C:\wamp64\www\projet_test_competances\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `interve...', Array, false)
+#4 C:\wamp64\www\projet_test_competances\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\wamp64\www\projet_test_competances\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\wamp64\www\projet_test_competances\app\Controllers\InterventionController.php(27): CodeIgniter\BaseModel->findAll()
+#7 C:\wamp64\www\projet_test_competances\system\CodeIgniter.php(934): App\Controllers\InterventionController->index()
+#8 C:\wamp64\www\projet_test_competances\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+#9 C:\wamp64\www\projet_test_competances\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\wamp64\www\projet_test_competances\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2025-12-30 03:08:34 --> Champ 'demandes.description' inconnu dans field list
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `interventions`.*, `demandes`.`description`
+FROM `interventions`
+JOIN `demandes_maintenance` ON `demandes_maintenance`.`id_demande` = `interventions`.`id_demande`', [], false)
+ 2 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\InterventionController.php(27): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 03:08:56 --> Undefined array key "designation_equip"
+in APPPATH\Views\interventions\index.php on line 28.
+ 1 APPPATH\Views\interventions\index.php(28): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "designation_equip"', 'APPPATH\\Views\\interventions\\index.php', 28)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\interventions\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('interventions/index', [], true)
+ 5 APPPATH\Controllers\InterventionController.php(29): view('interventions/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 03:08:57 --> Undefined array key "designation_equip"
+in APPPATH\Views\interventions\index.php on line 28.
+ 1 APPPATH\Views\interventions\index.php(28): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "designation_equip"', 'APPPATH\\Views\\interventions\\index.php', 28)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\interventions\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('interventions/index', [], true)
+ 5 APPPATH\Controllers\InterventionController.php(29): view('interventions/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 03:08:58 --> Undefined array key "designation_equip"
+in APPPATH\Views\interventions\index.php on line 28.
+ 1 APPPATH\Views\interventions\index.php(28): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "designation_equip"', 'APPPATH\\Views\\interventions\\index.php', 28)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\interventions\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('interventions/index', [], true)
+ 5 APPPATH\Controllers\InterventionController.php(29): view('interventions/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 03:09:48 --> Undefined array key "designation_equip"
+in APPPATH\Views\interventions\index.php on line 28.
+ 1 APPPATH\Views\interventions\index.php(28): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "designation_equip"', 'APPPATH\\Views\\interventions\\index.php', 28)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\interventions\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('interventions/index', [], true)
+ 5 APPPATH\Controllers\InterventionController.php(29): view('interventions/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 03:13:14 --> Undefined array key "designation_equip"
+in APPPATH\Views\interventions\index.php on line 28.
+ 1 APPPATH\Views\interventions\index.php(28): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "designation_equip"', 'APPPATH\\Views\\interventions\\index.php', 28)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\interventions\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('interventions/index', [], true)
+ 5 APPPATH\Controllers\InterventionController.php(29): view('interventions/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 03:29:06 --> Undefined array key "id_interv"
+in APPPATH\Views\interventions\index.php on line 27.
+ 1 APPPATH\Views\interventions\index.php(27): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_interv"', 'APPPATH\\Views\\interventions\\index.php', 27)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\interventions\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('interventions/index', [], true)
+ 5 APPPATH\Controllers\InterventionController.php(30): view('interventions/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 03:29:41 --> Undefined array key "date_intervention"
+in APPPATH\Views\interventions\index.php on line 29.
+ 1 APPPATH\Views\interventions\index.php(29): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "date_intervention"', 'APPPATH\\Views\\interventions\\index.php', 29)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\interventions\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('interventions/index', [], true)
+ 5 APPPATH\Controllers\InterventionController.php(30): view('interventions/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 03:30:08 --> Undefined array key "id_interv"
+in APPPATH\Views\interventions\index.php on line 27.
+ 1 APPPATH\Views\interventions\index.php(27): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_interv"', 'APPPATH\\Views\\interventions\\index.php', 27)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\interventions\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('interventions/index', [], true)
+ 5 APPPATH\Controllers\InterventionController.php(30): view('interventions/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 03:47:31 --> Undefined variable $demandes
+in APPPATH\Views\interventions\create.php on line 15.
+ 1 APPPATH\Views\interventions\create.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $demandes', 'APPPATH\\Views\\interventions\\create.php', 15)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\interventions\\create.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('interventions/create', [], true)
+ 5 APPPATH\Controllers\InterventionController.php(39): view('interventions/create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->create()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 04:00:51 --> Undefined array key "id_interv"
+in APPPATH\Views\demandes\index.php on line 26.
+ 1 APPPATH\Views\demandes\index.php(26): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id_interv"', 'APPPATH\\Views\\demandes\\index.php', 26)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\demandes\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('demandes/index', [], true)
+ 5 APPPATH\Controllers\DemandeMaintenanceController.php(27): view('demandes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 05:26:16 --> Undefined variable $demandes
+in APPPATH\Views\interventions\create.php on line 15.
+ 1 APPPATH\Views\interventions\create.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $demandes', 'APPPATH\\Views\\interventions\\create.php', 15)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\interventions\\create.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('interventions/create', [], true)
+ 5 APPPATH\Controllers\InterventionController.php(39): view('interventions/create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->create('53')
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 05:26:28 --> Undefined variable $demandes
+in APPPATH\Views\interventions\create.php on line 15.
+ 1 APPPATH\Views\interventions\create.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $demandes', 'APPPATH\\Views\\interventions\\create.php', 15)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\interventions\\create.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('interventions/create', [], true)
+ 5 APPPATH\Controllers\InterventionController.php(39): view('interventions/create', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->create('53')
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 05:36:58 --> Invalid file: "demandes.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('demandes.php')
+ 2 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('demandes', [], true)
+ 3 APPPATH\Controllers\DemandeMaintenanceController.php(23): view('demandes', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 6 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 05:37:00 --> Invalid file: "demandes.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('demandes.php')
+ 2 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('demandes', [], true)
+ 3 APPPATH\Controllers\DemandeMaintenanceController.php(23): view('demandes', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 6 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 05:38:11 --> Invalid file: "demandes.php"
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 33.
+ 1 SYSTEMPATH\View\View.php(201): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('demandes.php')
+ 2 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('demandes', [], true)
+ 3 APPPATH\Controllers\DemandeMaintenanceController.php(23): view('demandes', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 6 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 05:43:44 --> Undefined variable $demande
+in APPPATH\Views\demandes\index.php on line 26.
+ 1 APPPATH\Views\demandes\index.php(26): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $demande', 'APPPATH\\Views\\demandes\\index.php', 26)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\demandes\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('demandes/index', [], true)
+ 5 APPPATH\Controllers\DemandeMaintenanceController.php(27): view('demandes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 05:50:37 --> Undefined variable $demande
+in APPPATH\Views\demandes\index.php on line 26.
+ 1 APPPATH\Views\demandes\index.php(26): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $demande', 'APPPATH\\Views\\demandes\\index.php', 26)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\demandes\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('demandes/index', [], true)
+ 5 APPPATH\Controllers\DemandeMaintenanceController.php(27): view('demandes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 05:51:55 --> Undefined variable $demande
+in APPPATH\Views\demandes\index.php on line 26.
+ 1 APPPATH\Views\demandes\index.php(26): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $demande', 'APPPATH\\Views\\demandes\\index.php', 26)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\demandes\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('demandes/index', [], true)
+ 5 APPPATH\Controllers\DemandeMaintenanceController.php(27): view('demandes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 05:51:56 --> Undefined variable $demande
+in APPPATH\Views\demandes\index.php on line 26.
+ 1 APPPATH\Views\demandes\index.php(26): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $demande', 'APPPATH\\Views\\demandes\\index.php', 26)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\demandes\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('demandes/index', [], true)
+ 5 APPPATH\Controllers\DemandeMaintenanceController.php(27): view('demandes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 05:52:49 --> Undefined variable $demande
+in APPPATH\Views\demandes\index.php on line 26.
+ 1 APPPATH\Views\demandes\index.php(26): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $demande', 'APPPATH\\Views\\demandes\\index.php', 26)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\demandes\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('demandes/index', [], true)
+ 5 APPPATH\Controllers\DemandeMaintenanceController.php(27): view('demandes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 05:53:19 --> Undefined variable $demande_maintenance
+in APPPATH\Views\demandes\index.php on line 26.
+ 1 APPPATH\Views\demandes\index.php(26): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $demande_maintenance', 'APPPATH\\Views\\demandes\\index.php', 26)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\demandes\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('demandes/index', [], true)
+ 5 APPPATH\Controllers\DemandeMaintenanceController.php(27): view('demandes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 05:53:32 --> Undefined variable $demande
+in APPPATH\Views\demandes\index.php on line 26.
+ 1 APPPATH\Views\demandes\index.php(26): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $demande', 'APPPATH\\Views\\demandes\\index.php', 26)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\demandes\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('demandes/index', [], true)
+ 5 APPPATH\Controllers\DemandeMaintenanceController.php(27): view('demandes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-12-30 06:31:38 --> mysqli_sql_exception: La table 'test_comp_db.demandes' n'existe pas in C:\wamp64\www\projet_test_competances\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competances\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `interve...', 0)
+#1 C:\wamp64\www\projet_test_competances\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `interve...')
+#2 C:\wamp64\www\projet_test_competances\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `interve...')
+#3 C:\wamp64\www\projet_test_competances\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `interve...', Array, false)
+#4 C:\wamp64\www\projet_test_competances\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\wamp64\www\projet_test_competances\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\wamp64\www\projet_test_competances\app\Controllers\InterventionController.php(27): CodeIgniter\BaseModel->findAll()
+#7 C:\wamp64\www\projet_test_competances\system\CodeIgniter.php(934): App\Controllers\InterventionController->index()
+#8 C:\wamp64\www\projet_test_competances\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+#9 C:\wamp64\www\projet_test_competances\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\wamp64\www\projet_test_competances\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2025-12-30 06:31:38 --> La table 'test_comp_db.demandes' n'existe pas
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `interventions`.*, `demandes`.`description`
+FROM `interventions`
+JOIN `demandes` ON `demandes`.`id_demande` = `interventions`.`id_demande`', [], false)
+ 2 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\InterventionController.php(27): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 06:32:53 --> Undefined array key "designation_equip"
+in APPPATH\Views\interventions\index.php on line 28.
+ 1 APPPATH\Views\interventions\index.php(28): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "designation_equip"', 'APPPATH\\Views\\interventions\\index.php', 28)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\interventions\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('interventions/index', [], true)
+ 5 APPPATH\Controllers\InterventionController.php(29): view('interventions/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 06:37:34 --> Undefined array key "designation_equip"
+in APPPATH\Views\interventions\index.php on line 28.
+ 1 APPPATH\Views\interventions\index.php(28): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "designation_equip"', 'APPPATH\\Views\\interventions\\index.php', 28)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\interventions\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('interventions/index', [], true)
+ 5 APPPATH\Controllers\InterventionController.php(29): view('interventions/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-12-30 06:51:18 --> mysqli_sql_exception: La table 'test_comp_db.demandes' n'existe pas in C:\wamp64\www\projet_test_competances\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competances\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `interve...', 0)
+#1 C:\wamp64\www\projet_test_competances\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `interve...')
+#2 C:\wamp64\www\projet_test_competances\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `interve...')
+#3 C:\wamp64\www\projet_test_competances\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `interve...', Array, false)
+#4 C:\wamp64\www\projet_test_competances\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\wamp64\www\projet_test_competances\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\wamp64\www\projet_test_competances\app\Controllers\InterventionController.php(28): CodeIgniter\BaseModel->findAll()
+#7 C:\wamp64\www\projet_test_competances\system\CodeIgniter.php(934): App\Controllers\InterventionController->index()
+#8 C:\wamp64\www\projet_test_competances\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+#9 C:\wamp64\www\projet_test_competances\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\wamp64\www\projet_test_competances\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2025-12-30 06:51:18 --> La table 'test_comp_db.demandes' n'existe pas
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `interventions`.*, `equipements`.`designation` AS `designation_equip`
+FROM `interventions`
+JOIN `demandes` ON `demandes`.`id_demande` = `interventions`.`id_demande`
+JOIN `equipements` ON `equipements`.`id` = `demandes`.`id_equipement`', [], false)
+ 2 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\InterventionController.php(28): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-12-30 06:52:00 --> mysqli_sql_exception: Champ 'equipements.designation' inconnu dans field list in C:\wamp64\www\projet_test_competances\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competances\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `interve...', 0)
+#1 C:\wamp64\www\projet_test_competances\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `interve...')
+#2 C:\wamp64\www\projet_test_competances\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `interve...')
+#3 C:\wamp64\www\projet_test_competances\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `interve...', Array, false)
+#4 C:\wamp64\www\projet_test_competances\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\wamp64\www\projet_test_competances\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\wamp64\www\projet_test_competances\app\Controllers\InterventionController.php(28): CodeIgniter\BaseModel->findAll()
+#7 C:\wamp64\www\projet_test_competances\system\CodeIgniter.php(934): App\Controllers\InterventionController->index()
+#8 C:\wamp64\www\projet_test_competances\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+#9 C:\wamp64\www\projet_test_competances\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\wamp64\www\projet_test_competances\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2025-12-30 06:52:00 --> Champ 'equipements.designation' inconnu dans field list
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `interventions`.*, `equipements`.`designation` AS `designation_equip`
+FROM `interventions`
+JOIN `demandes_maintenance` ON `demandes_maintenance`.`id_demande` = `interventions`.`id_demande`
+JOIN `equipements` ON `equipements`.`id` = `demandes_maintenance`.`id_equipement`', [], false)
+ 2 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\InterventionController.php(28): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-12-30 06:52:18 --> mysqli_sql_exception: Champ 'equipements.id' inconnu dans on clause in C:\wamp64\www\projet_test_competances\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competances\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `interve...', 0)
+#1 C:\wamp64\www\projet_test_competances\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `interve...')
+#2 C:\wamp64\www\projet_test_competances\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `interve...')
+#3 C:\wamp64\www\projet_test_competances\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `interve...', Array, false)
+#4 C:\wamp64\www\projet_test_competances\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\wamp64\www\projet_test_competances\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\wamp64\www\projet_test_competances\app\Controllers\InterventionController.php(28): CodeIgniter\BaseModel->findAll()
+#7 C:\wamp64\www\projet_test_competances\system\CodeIgniter.php(934): App\Controllers\InterventionController->index()
+#8 C:\wamp64\www\projet_test_competances\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+#9 C:\wamp64\www\projet_test_competances\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\wamp64\www\projet_test_competances\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2025-12-30 06:52:18 --> Champ 'equipements.id' inconnu dans on clause
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `interventions`.*, `equipements`.`designation_equip` AS `designation_equip`
+FROM `interventions`
+JOIN `demandes_maintenance` ON `demandes_maintenance`.`id_demande` = `interventions`.`id_demande`
+JOIN `equipements` ON `equipements`.`id` = `demandes_maintenance`.`id_equipement`', [], false)
+ 2 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\InterventionController.php(28): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-12-30 06:52:50 --> mysqli_sql_exception: Champ 'demandes_maintenance.id_equipement' inconnu dans on clause in C:\wamp64\www\projet_test_competances\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competances\system\Database\MySQLi\Connection.php(295): mysqli->query('SELECT `interve...', 0)
+#1 C:\wamp64\www\projet_test_competances\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `interve...')
+#2 C:\wamp64\www\projet_test_competances\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `interve...')
+#3 C:\wamp64\www\projet_test_competances\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `interve...', Array, false)
+#4 C:\wamp64\www\projet_test_competances\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\wamp64\www\projet_test_competances\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\wamp64\www\projet_test_competances\app\Controllers\InterventionController.php(28): CodeIgniter\BaseModel->findAll()
+#7 C:\wamp64\www\projet_test_competances\system\CodeIgniter.php(934): App\Controllers\InterventionController->index()
+#8 C:\wamp64\www\projet_test_competances\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+#9 C:\wamp64\www\projet_test_competances\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\wamp64\www\projet_test_competances\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2025-12-30 06:52:50 --> Champ 'demandes_maintenance.id_equipement' inconnu dans on clause
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `interventions`.*, `equipements`.`designation_equip` AS `designation_equip`
+FROM `interventions`
+JOIN `demandes_maintenance` ON `demandes_maintenance`.`id_demande` = `interventions`.`id_demande`
+JOIN `equipements` ON `equipements`.`id_equip` = `demandes_maintenance`.`id_equipement`', [], false)
+ 2 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\InterventionController.php(28): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 7 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 06:53:19 --> Undefined variable $demande
+in APPPATH\Views\demandes\index.php on line 26.
+ 1 APPPATH\Views\demandes\index.php(26): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $demande', 'APPPATH\\Views\\demandes\\index.php', 26)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\demandes\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('demandes/index', [], true)
+ 5 APPPATH\Controllers\DemandeMaintenanceController.php(27): view('demandes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 06:54:19 --> Undefined variable $demande
+in APPPATH\Views\demandes\index.php on line 26.
+ 1 APPPATH\Views\demandes\index.php(26): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $demande', 'APPPATH\\Views\\demandes\\index.php', 26)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\demandes\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('demandes/index', [], true)
+ 5 APPPATH\Controllers\DemandeMaintenanceController.php(27): view('demandes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 06:54:39 --> Undefined variable $demande
+in APPPATH\Views\demandes\index.php on line 26.
+ 1 APPPATH\Views\demandes\index.php(26): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $demande', 'APPPATH\\Views\\demandes\\index.php', 26)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\demandes\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('demandes/index', [], true)
+ 5 APPPATH\Controllers\DemandeMaintenanceController.php(27): view('demandes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 07:00:20 --> Undefined variable $demande
+in APPPATH\Views\demandes\index.php on line 26.
+ 1 APPPATH\Views\demandes\index.php(26): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $demande', 'APPPATH\\Views\\demandes\\index.php', 26)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\demandes\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('demandes/index', [], true)
+ 5 APPPATH\Controllers\DemandeMaintenanceController.php(27): view('demandes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 07:01:25 --> Undefined array key "designation_equip"
+in APPPATH\Views\demandes\index.php on line 18.
+ 1 APPPATH\Views\demandes\index.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "designation_equip"', 'APPPATH\\Views\\demandes\\index.php', 18)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\demandes\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('demandes/index', [], true)
+ 5 APPPATH\Controllers\DemandeMaintenanceController.php(27): view('demandes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 07:03:45 --> syntax error, unexpected end of file
+in APPPATH\Views\demandes\index.php on line 40.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('demandes/index', [], true)
+ 3 APPPATH\Controllers\DemandeMaintenanceController.php(27): view('demandes/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 6 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 07:05:32 --> syntax error, unexpected end of file
+in APPPATH\Views\demandes\index.php on line 40.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('demandes/index', [], true)
+ 3 APPPATH\Controllers\DemandeMaintenanceController.php(27): view('demandes/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 6 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 07:06:06 --> syntax error, unexpected end of file
+in APPPATH\Views\demandes\index.php on line 40.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('demandes/index', [], true)
+ 3 APPPATH\Controllers\DemandeMaintenanceController.php(27): view('demandes/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 6 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 07:07:53 --> syntax error, unexpected end of file
+in APPPATH\Views\demandes\index.php on line 40.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('demandes/index', [], true)
+ 3 APPPATH\Controllers\DemandeMaintenanceController.php(27): view('demandes/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 6 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 07:07:54 --> syntax error, unexpected end of file
+in APPPATH\Views\demandes\index.php on line 40.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('demandes/index', [], true)
+ 3 APPPATH\Controllers\DemandeMaintenanceController.php(27): view('demandes/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 6 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 07:08:22 --> syntax error, unexpected end of file
+in APPPATH\Views\demandes\index.php on line 40.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('demandes/index', [], true)
+ 3 APPPATH\Controllers\DemandeMaintenanceController.php(27): view('demandes/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 6 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 07:08:24 --> syntax error, unexpected end of file
+in APPPATH\Views\demandes\index.php on line 40.
+ 1 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('demandes/index', [], true)
+ 3 APPPATH\Controllers\DemandeMaintenanceController.php(27): view('demandes/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 6 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-12-30 07:09:11 --> Undefined array key "designation_equip"
+in APPPATH\Views\demandes\index.php on line 18.
+ 1 APPPATH\Views\demandes\index.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "designation_equip"', 'APPPATH\\Views\\demandes\\index.php', 18)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\demandes\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('demandes/index', [], true)
+ 5 APPPATH\Controllers\DemandeMaintenanceController.php(27): view('demandes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\DemandeMaintenanceController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DemandeMaintenanceController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2025-12-30 09:07:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-30 09:07:44 --> mysqli_sql_exception: Duplicata du champ 'test1' pour la clef 'equipements.code_equip' in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:295
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(295): mysqli->query('INSERT INTO `eq...', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(691): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `eq...')
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(605): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `eq...')
+#3 C:\wamp64\www\projet_test_competences\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `eq...', Array, false)
+#4 C:\wamp64\www\projet_test_competences\system\Model.php(330): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\wamp64\www\projet_test_competences\system\BaseModel.php(782): CodeIgniter\Model->doInsert(Array)
+#6 C:\wamp64\www\projet_test_competences\system\Model.php(730): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\wamp64\www\projet_test_competences\app\Controllers\EquipementController.php(49): CodeIgniter\Model->insert(Array)
+#8 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\EquipementController->store()
+#9 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipementController))
+#10 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2025-12-30 09:07:44 --> Duplicata du champ 'test1' pour la clef 'equipements.code_equip'
+in SYSTEMPATH\Database\BaseConnection.php on line 645.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `equipements` (`code_equip`, `designation_equip`, `date_mise_service_equip`) VALUES (:code_equip:, :designation_equip:, :date_mise_service_equip:)', [...], false)
+ 2 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(782): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(730): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\EquipementController.php(49): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\EquipementController->store()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EquipementController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+INFO - 2025-12-30 09:08:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-12-30 09:08:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-30 11:04:01 --> Undefined array key "description"
+in APPPATH\Views\interventions\index.php on line 31.
+ 1 APPPATH\Views\interventions\index.php(31): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "description"', 'APPPATH\\Views\\interventions\\index.php', 31)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\interventions\\index.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1184): CodeIgniter\View\View->render('interventions/index', [], true)
+ 5 APPPATH\Controllers\InterventionController.php(30): view('interventions/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\InterventionController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\InterventionController))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

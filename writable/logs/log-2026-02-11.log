@@ -1,0 +1,94 @@
+INFO - 2026-02-11 15:15:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-11 15:16:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-11 15:21:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-02-11 15:41:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-02-11 17:16:27 --> Error connecting to the database: mysqli_sql_exception: Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:174
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(174): mysqli->real_connect('localhost', 'root', '', 'test_comp_db', 3306, '', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(573): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\wamp64\www\projet_test_competences\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `type_in...', Array, false)
+#4 C:\wamp64\www\projet_test_competences\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\wamp64\www\projet_test_competences\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\wamp64\www\projet_test_competences\app\Models\InterventionModel.php(35): CodeIgniter\BaseModel->findAll()
+#7 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(34): App\Models\InterventionModel->countBytype()
+#8 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#9 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#10 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(573): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `type_in...', Array, false)
+#3 C:\wamp64\www\projet_test_competences\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\wamp64\www\projet_test_competences\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\wamp64\www\projet_test_competences\app\Models\InterventionModel.php(35): CodeIgniter\BaseModel->findAll()
+#6 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(34): App\Models\InterventionModel->countBytype()
+#7 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#8 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#9 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2026-02-11 17:16:27 --> Unable to connect to the database.
+Main connection [MySQLi]: Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(573): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `type_intervention`, COUNT(*) as total
+FROM `interventions`
+GROUP BY `type_intervention`', [], false)
+ 3 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Models\InterventionModel.php(35): CodeIgniter\BaseModel->findAll()
+ 6 APPPATH\Controllers\ReportingController.php(34): App\Models\InterventionModel->countBytype()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2026-02-11 17:18:04 --> Error connecting to the database: mysqli_sql_exception: Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:174
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php(174): mysqli->real_connect('localhost', 'root', '', 'test_comp_db', 3306, '', 0)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(573): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\wamp64\www\projet_test_competences\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `type_in...', Array, false)
+#4 C:\wamp64\www\projet_test_competences\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\wamp64\www\projet_test_competences\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\wamp64\www\projet_test_competences\app\Models\InterventionModel.php(35): CodeIgniter\BaseModel->findAll()
+#7 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(34): App\Models\InterventionModel->countBytype()
+#8 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#9 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#10 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée in C:\wamp64\www\projet_test_competences\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\wamp64\www\projet_test_competences\system\Database\BaseConnection.php(573): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\wamp64\www\projet_test_competences\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `type_in...', Array, false)
+#3 C:\wamp64\www\projet_test_competences\system\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\wamp64\www\projet_test_competences\system\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\wamp64\www\projet_test_competences\app\Models\InterventionModel.php(35): CodeIgniter\BaseModel->findAll()
+#6 C:\wamp64\www\projet_test_competences\app\Controllers\ReportingController.php(34): App\Models\InterventionModel->countBytype()
+#7 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+#8 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+#9 C:\wamp64\www\projet_test_competences\system\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\wamp64\www\projet_test_competences\public\index.php(67): CodeIgniter\CodeIgniter->run()
+#11 {main}
+CRITICAL - 2026-02-11 17:18:04 --> Unable to connect to the database.
+Main connection [MySQLi]: Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(573): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `type_intervention`, COUNT(*) as total
+FROM `interventions`
+GROUP BY `type_intervention`', [], false)
+ 3 SYSTEMPATH\Model.php(241): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(618): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Models\InterventionModel.php(35): CodeIgniter\BaseModel->findAll()
+ 6 APPPATH\Controllers\ReportingController.php(34): App\Models\InterventionModel->countBytype()
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\ReportingController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReportingController))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
