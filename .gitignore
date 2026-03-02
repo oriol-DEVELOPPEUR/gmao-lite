@@ -1,0 +1,46 @@
+# =========================
+# Fichiers de configuration sensibles
+# =========================
+.env
+.env.backup
+.env.local
+
+# =========================
+# Dossiers générés / temporaires
+# =========================
+writable/cache/
+writable/logs/
+writable/session/
+writable/uploads/
+
+# =========================
+# Vendor et dépendances
+# =========================
+vendor/
+
+# Composer
+composer.lock
+
+# =========================
+# IDE / OS / fichiers temporaires
+# =========================
+*.log
+*.tmp
+*.swp
+*.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# CodeIgniter 4
+# =========================
+/public/assets/*
+!public/assets/.gitkeep  # si tu veux garder le dossier vide sur GitHub
+/tests/_support/_generated/
+
+# =========================
+# Autres
+# =========================
+*.bak
+*.old
